@@ -28,6 +28,17 @@ Built using Streamlit and Google Gemini API to automate SOC alert-to-email conve
 - Streamlit UI for analyst workflow
 - Incident escalation email generation
 
+## Supported Alert Formats
+
+This tool processes structured SOC alert JSON from multiple security sources including:
+
+- XDR platforms (e.g. Cortex XDR)
+- Office 365 audit logs
+- SIEM-enriched alert pipelines
+- Vendor-agnostic security event JSON
+
+The parser uses fallback mapping to handle variations in field naming across different systems.
+
 ## Installation
 
 Clone the repository:
