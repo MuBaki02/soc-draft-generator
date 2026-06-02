@@ -25,7 +25,7 @@ Built with Streamlit and Gemini API to reduce manual effort when drafting incide
 Clone the repository:
 
 ```bash
-git clone https://github.com/MuBaki02/soc-draft-generator
+git clone https://github.com/YOUR_USERNAME/SOC-Draft-Tool.git
 ```
 
 Install dependencies:
@@ -53,3 +53,9 @@ python -m streamlit run app.py
 SOC analysts often spend time manually drafting customer verification and escalation emails from security alerts.
 
 This project automates the drafting process by transforming structured alert data into consistent, professional communications while reducing repetitive analyst workload.
+
+## Screenshot
+
+![Main Page](screenshots/home.png)
+
+![Generated Output](screenshots/output.png)

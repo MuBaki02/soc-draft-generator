@@ -167,7 +167,7 @@ with st.sidebar:
         "color:#e5e7eb; margin-bottom:0'>🛡️ SOC Draft Tool</h2>"
         "<p style='font-size:0.70rem; color:#4b5563; letter-spacing:1px; "
         "text-transform:uppercase; margin-top:0.25rem; font-family:JetBrains Mono,monospace'>"
-        "DeltaSpike Asia · v1.0</p>",
+        "A. Muiz · v1.0</p>",
         unsafe_allow_html=True
     )
     st.divider()
