@@ -2,7 +2,7 @@
 
 AI-powered Security Operations Center (SOC) automation tool that converts raw security alert JSON into structured escalation emails using Google Gemini.
 
-Built with Streamlit and Gemini API to reduce manual effort when drafting incident verification and escalation communications.
+Built using Streamlit and Google Gemini API to automate SOC alert-to-email conversion and reduce manual incident reporting workload.
 
 ## Features
 
@@ -20,12 +20,20 @@ Built with Streamlit and Gemini API to reduce manual effort when drafting incide
 - Google Gemini API
 - JSON Processing
 
+## Key Highlights
+
+- XDR alert parsing (structured JSON ingestion)
+- Prompt engineering for SOC automation
+- Gemini API integration
+- Streamlit UI for analyst workflow
+- Incident escalation email generation
+
 ## Installation
 
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/SOC-Draft-Tool.git
+git clone https://github.com/MuBaki02/soc-draft-generator.git
 ```
 
 Install dependencies:
