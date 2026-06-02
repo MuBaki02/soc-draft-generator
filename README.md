@@ -25,7 +25,7 @@ Built with Streamlit and Gemini API to reduce manual effort when drafting incide
 Clone the repository:
 
 ```bash
-git clone [https://github.com/MuBaki02/soc-draft-generator]
+git clone https://github.com/MuBaki02/soc-draft-generator
 ```
 
 Install dependencies:
