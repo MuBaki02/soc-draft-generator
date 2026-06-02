@@ -56,14 +56,14 @@ This project automates the drafting process by transforming structured alert dat
 
 ## Screenshot
 
-### 🖥️ Main Page
+### Main Page
 ![Main Page](screenshots/home.png)
 
 SOC Draft Tool interface where analysts input raw alert JSON and API key.
 
 ---
 
-### 📄 Generated Output
+### Generated Output
 ![Generated Output](screenshots/output.png)
 
 AI-generated SOC escalation email based on parsed XDR alert data.
